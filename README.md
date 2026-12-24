@@ -1,4 +1,4 @@
-Operational Data Analyst| SQL, Python, Power BI,& Python | Transforming Data into Strategic Insights & Measurable Impact
+Business Analyst | Transforming Data into Strategic Insights & Measurable Impact
 
 
 “I’m a Data Analyst specializing in data quality, ETL, and business intelligence, with strong expertise in SQL, Python, Power BI, Tableau, and BigQuery. 
